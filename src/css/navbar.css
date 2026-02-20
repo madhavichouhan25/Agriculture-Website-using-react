@@ -1,0 +1,39 @@
+
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: -100%; 
+    width: 100%;
+    height: auto;
+    background: #1b5e20;
+    flex-direction: column;
+    text-align: center;
+    transition: 0.5s all ease;
+    z-index: 999;
+    padding: 20px 0;
+  }
+
+ 
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 15px 0;
+  }
+
+  .menu-toggle {
+    display: block; 
+    font-size: 30px;
+    cursor: pointer;
+    color: #fff;
+  }
+}
+
+
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
+}

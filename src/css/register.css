@@ -1,0 +1,119 @@
+/* ===== Register Page CSS ===== */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Background wrapper */
+.farm-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #28a745, #85d68c); /* green gradient */
+}
+
+/* Auth Card */
+.auth-card {
+  background-color: #fff;
+  padding: 40px 30px;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.auth-card h2 {
+  font-size: 2rem;
+  color: #28a745;
+  margin-bottom: 30px;
+}
+
+/* Form Inputs */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-card input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40,167,69,0.3);
+}
+
+/* Submit Button */
+.auth-card button {
+  padding: 12px 25px;
+  background-color: #28a745;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.auth-card button:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
+}
+
+/* Links */
+.auth-card p {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.auth-card p a {
+  color: #28a745;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.auth-card p a:hover {
+  color: #145214;
+}
+
+/* Error / success message */
+.auth-card p[style] {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 20px;
+  }
+
+  .auth-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .auth-card input {
+    font-size: 0.95rem;
+  }
+}
